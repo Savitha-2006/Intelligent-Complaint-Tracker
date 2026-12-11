@@ -21,3 +21,16 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+complainttracker/node_modules/
+complainttracker/client/node_modules/
+complainttracker/client/build/
+complainttracker/client/.git-backup/
+complainttracker/.env
+complainttracker/client/.env
+/complainttracker/node_modules/
+node_modules/
+client/node_modules/
+server/node_modules/
+.env
+dist/
+build/
