@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "uuid": "cb94af5b-da2d-4cd0-91f0-aeebfa237aa8",
+      "name": "System Admin",
+      "email": "admin@cms.com",
+      "password": "$2a$10$Il2r.Kq4w0p1x91F1kY7b.i.cIpxB2uP/t5hUOi/yNfJP6vQxKogq",
+      "role": "admin",
+      "created_at": "2026-04-21T06:44:10.941Z",
+      "updated_at": "2026-04-21T06:44:10.941Z"
+    },
+    {
+      "id": 2,
+      "uuid": "940cb9a9-022f-4fd7-a297-3dd8c0dc5923",
+      "name": "Support Staff",
+      "email": "staff@cms.com",
+      "password": "$2a$10$hgAGfaLPLMNQMwypzerpB.evK2069BAgRZtiOkV72HFiGT3akv4HS",
+      "role": "staff",
+      "created_at": "2026-04-21T06:44:10.941Z",
+      "updated_at": "2026-04-21T06:44:10.941Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "title": "plumpimg issues",
+      "description": "need to rectify my complaint",
+      "category": "Technical",
+      "priority": "High",
+      "status": "Pending",
+      "user_id": 1,
+      "assigned_to": null,
+      "auto_prioritized": 1,
+      "raised_by_admin": 1,
+      "created_at": "2026-04-21T10:31:34.701Z",
+      "updated_at": "2026-04-21T10:31:34.701Z",
+      "resolved_at": null
+    },
+    {
+      "id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "title": "billing",
+      "description": "rectify it",
+      "category": "Billing",
+      "priority": "Medium",
+      "status": "Verified",
+      "user_id": 1,
+      "assigned_to": null,
+      "auto_prioritized": 0,
+      "raised_by_admin": 1,
+      "created_at": "2026-04-21T13:46:43.240Z",
+      "updated_at": "2026-04-21T13:47:00.494Z",
+      "resolved_at": null
+    }
+  ],
+  "attachments": [],
+  "complaint_logs": [
+    {
+      "id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "user_id": 1,
+      "action": "created",
+      "comment": "Complaint raised by admin with priority: High (auto-detected from keyword: \"issue\")",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-21T10:31:34.701Z"
+    },
+    {
+      "id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "user_id": 1,
+      "action": "created",
+      "comment": "Complaint raised by admin with priority: Medium",
+      "old_value": null,
+      "new_value": null,
+      "created_at": "2026-04-21T13:46:43.240Z"
+    },
+    {
+      "id": 3,
+      "complaint_id": "CMP-2026-00002",
+      "user_id": 1,
+      "action": "status_changed",
+      "comment": null,
+      "old_value": "Pending",
+      "new_value": "Verified",
+      "created_at": "2026-04-21T13:47:00.494Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "message": "New complaint: plumpimg issues [High]",
+      "type": "new_complaint",
+      "is_read": true,
+      "created_at": "2026-04-21T10:31:34.707Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00001",
+      "message": "New complaint: plumpimg issues [High]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T10:31:34.712Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00001",
+      "message": "Your complaint \"plumpimg issues\" was submitted. ID: CMP-2026-00001",
+      "type": "success",
+      "is_read": true,
+      "created_at": "2026-04-21T10:31:34.717Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "New complaint: billing [Medium]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T13:46:43.260Z"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "complaint_id": "CMP-2026-00002",
+      "message": "New complaint: billing [Medium]",
+      "type": "new_complaint",
+      "is_read": false,
+      "created_at": "2026-04-21T13:46:43.278Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "Your complaint \"billing\" was submitted. ID: CMP-2026-00002",
+      "type": "success",
+      "is_read": false,
+      "created_at": "2026-04-21T13:46:43.303Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "complaint_id": "CMP-2026-00002",
+      "message": "Your complaint \"billing\" status: Pending → Verified",
+      "type": "info",
+      "is_read": false,
+      "created_at": "2026-04-21T13:47:00.531Z"
+    }
+  ],
+  "_counters": {
+    "complaints": 0
+  }
+}
